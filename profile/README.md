@@ -28,8 +28,8 @@ The stdio adapter [`parallelpreview-mcp`](https://www.npmjs.com/package/parallel
 
 ## Examples
 
-- [example-compose-app](https://github.com/parallel-sandbox/example-compose-app): a multi-service docker compose app run in a box
-- [example-web-with-logs](https://github.com/parallel-sandbox/example-web-with-logs): browser errors sent to the log service with source maps
+- [example-compose-app](https://github.com/parallel-preview/example-compose-app): a multi-service docker compose app run in a box
+- [example-web-with-logs](https://github.com/parallel-preview/example-web-with-logs): browser errors sent to the log service with source maps
 
 [Pricing](https://parallelpreview.com/en/pricing/)
 
